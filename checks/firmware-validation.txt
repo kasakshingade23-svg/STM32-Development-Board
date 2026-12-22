@@ -1,0 +1,1 @@
+Host GCC C syntax check passed. ARM cross-compiler not installed; target build, flashing and physical blinking remain unverified.
