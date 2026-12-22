@@ -1,0 +1,97 @@
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+ .data          0x00000000        0x0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+ .bss           0x00000000        0x0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+ .data          0x00000000        0x0 C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o
+ .bss           0x00000000        0x0 C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o
+ .comment       0x00000000       0x46 C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00008000         xr
+RAM              0x20000000         0x00002000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+LOAD C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o
+                0x20002000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000       0xc0
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0xc0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+                0x08000000                vector_table
+                0x080000c0                        . = ALIGN (0x4)
+
+.text           0x080000c0       0xe0
+ *(.text*)
+ .text.Reset_Handler
+                0x080000c0       0x40 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+                0x080000c0                Reset_Handler
+ .text.Default_Handler
+                0x08000100        0x2 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+                0x08000100                Default_Handler
+ *fill*         0x08000102        0x2 
+ .text          0x08000104       0x34 C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o
+ .text.startup  0x08000138       0x68 C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o
+                0x08000138                main
+ *(.rodata*)
+                0x080001a0                        . = ALIGN (0x4)
+
+.glue_7         0x080001a0        0x0
+ .glue_7        0x080001a0        0x0 linker stubs
+
+.glue_7t        0x080001a0        0x0
+ .glue_7t       0x080001a0        0x0 linker stubs
+
+.vfp11_veneer   0x080001a0        0x0
+ .vfp11_veneer  0x080001a0        0x0 linker stubs
+
+.v4_bx          0x080001a0        0x0
+ .v4_bx         0x080001a0        0x0 linker stubs
+
+.iplt           0x080001a0        0x0
+ .iplt          0x080001a0        0x0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+
+.rel.dyn        0x080001a0        0x0
+ .rel.iplt      0x080001a0        0x0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+
+.data           0x20000000        0x0 load address 0x080001a0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+                0x080001a0                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x080001a0
+ .igot.plt      0x20000000        0x0 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+
+.bss            0x20000000        0x0 load address 0x080001a0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sbss = .
+ *(.bss*)
+ *(COMMON)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _ebss = .
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+OUTPUT(build/blink.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2e
+ .ARM.attributes
+                0x00000000       0x22 C:\Users\kasak\AppData\Local\Temp\ccoJSOV9.o
+ .ARM.attributes
+                0x00000022       0x2c C:\Users\kasak\AppData\Local\Temp\ccwyl5Gn.o

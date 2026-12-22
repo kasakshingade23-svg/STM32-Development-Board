@@ -1,1 +1,1 @@
-Host GCC C syntax check passed. ARM cross-compiler not installed; target build, flashing and physical blinking remain unverified.
+ARM GCC 16.2.1 compilation successful. Firmware size: 416 bytes. ELF, HEX and BIN files generated. Physical hardware testing pending. 
