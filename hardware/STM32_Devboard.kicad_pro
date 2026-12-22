@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "filename": "STM32_Devboard.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.05
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_copper_edge_clearance": 0.2,
+        "min_silk_text_height": 1.0,
+        "min_silk_text_thickness": 0.15
+      }
+    }
+  }
+}
