@@ -3,7 +3,7 @@
 (rule "JLC 2L trace width"
   (constraint track_width (min 0.15mm)))
 (rule "JLC 2L copper separation"
-  (constraint clearance (min 0.15mm)))
+  (constraint clearance (min 0.20mm)))
 (rule "JLC routed board edge"
   (constraint edge_clearance (min 0.20mm)))
 (rule "JLC via size"
